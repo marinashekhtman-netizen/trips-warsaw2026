@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>וורשה 2026 | מסלול טיול</title>
+    <title>וורשה 2026 | מסלול טיול מעודכן</title>
     <link href="https://fonts.googleapis.com/css2?family=Assistant:wght@300;400;700&display=swap" rel="stylesheet">
     <style>
         :root {
@@ -11,6 +11,7 @@
             --accent: #e67e22;
             --bg: #f8f9fa;
             --white: #ffffff;
+            --highlight-bg: #fff3e6;
         }
 
         body {
@@ -26,7 +27,7 @@
             background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1519197924294-4ba991a11128?auto=format&fit=crop&w=1350&q=80');
             background-size: cover;
             background-position: center;
-            height: 400px;
+            height: 350px;
             display: flex;
             flex-direction: column;
             justify-content: center;
@@ -36,12 +37,12 @@
             padding: 0 20px;
         }
 
-        h1 { margin: 0; font-size: 3rem; text-shadow: 2px 2px 4px rgba(0,0,0,0.5); }
-        .subtitle { font-size: 1.2rem; margin-top: 10px; }
+        h1 { margin: 0; font-size: 2.8rem; text-shadow: 2px 2px 4px rgba(0,0,0,0.5); }
+        .subtitle { font-size: 1.2rem; margin-top: 10px; opacity: 0.9; }
 
         .container {
             max-width: 900px;
-            margin: -50px auto 50px;
+            margin: -40px auto 50px;
             padding: 0 20px;
         }
 
@@ -56,107 +57,106 @@
         .day-box {
             border-right: 4px solid var(--accent);
             padding-right: 20px;
-            margin-bottom: 40px;
+            margin-bottom: 35px;
         }
 
         .day-title {
             color: var(--accent);
-            font-size: 1.5rem;
-            margin-bottom: 10px;
+            font-size: 1.4rem;
+            margin-bottom: 12px;
             font-weight: bold;
         }
 
-        .highlight {
-            background: #fff3e6;
+        .reservation-box {
+            background: #fdf2f2;
+            border: 1px dashed #e74c3c;
+            border-right: 4px solid #e74c3c;
             padding: 15px;
             border-radius: 8px;
-            border-right: 4px solid #d35400;
-            margin: 20px 0;
+            margin-top: 15px;
+            display: flex;
+            align-items: center;
+        }
+
+        .reservation-icon {
+            font-size: 1.5rem;
+            margin-left: 15px;
         }
 
         .footer {
             background: var(--primary);
             color: white;
             text-align: center;
-            padding: 40px 0;
+            padding: 30px 0;
+            font-size: 0.9rem;
         }
 
-        ul { padding-right: 20px; }
-        li { margin-bottom: 10px; }
+        ul { padding-right: 20px; margin: 10px 0; }
+        li { margin-bottom: 8px; }
 
         @media (max-width: 600px) {
             h1 { font-size: 2rem; }
-            .container { margin-top: 20px; }
+            header { height: 250px; }
         }
     </style>
 </head>
 <body>
 
 <header>
-    <h1>ורשה: 14.5 - 18.5</h1>
-    <p class="subtitle">מסלול אישי עבור 4 מבוגרים | מלון Sofitel Victoria</p>
+    <h1>וורשה 2026</h1>
+    <p class="subtitle">14.5 - 18.5 | מלון Sofitel Victoria | 4 מבוגרים</p>
 </header>
 
 <div class="container">
     <div class="card">
-        <h2>תקציר המסלול</h2>
-        <p>טיול המשלב היסטוריה, תרבות וחוויית קניות (Shopping) באחד היעדים המשתלמים באירופה.</p>
         
         <div class="day-box">
-            <div class="day-title">יום 1: העיר העתיקה (14.5)</div>
+            <div class="day-title">יום חמישי | 14.5 | הגעה והעיר העתיקה</div>
             <ul>
-                <li>נחיתה ב-9:00, צ'ק אין במלון Sofitel.</li>
-                <li>סיור ב-Krakowskie Przedmieście לכיוון העיר העתיקה.</li>
-                <li>ביקור בטירה המלכותית ובכיכר השוק.</li>
+                <li><strong>9:00:</strong> נחיתה בשדה התעופה שופן (WAW).</li>
+                <li>צ'ק-אין/השארת מזוודות במלון <strong>Sofitel Victoria</strong>.</li>
+                <li>טיול רגלי ב"דרך המלך" (Krakowskie Przedmieście).</li>
+                <li>סיור בעיר העתיקה (Stare Miasto) והטירה המלכותית.</li>
             </ul>
         </div>
 
         <div class="day-box">
-            <div class="day-title">יום 2: היסטוריה יהודית (15.5)</div>
+            <div class="day-title">יום שישי | 15.5 | מורשת והיסטוריה</div>
             <ul>
-                <li>מוזיאון POLIN המרהיב.</li>
-                <li>סיור באזור הגטו הישן ואנדרטת רפפורט.</li>
-                <li>ערב בכיכר Grzybowski.</li>
+                <li>ביקור במוזיאון <strong>POLIN</strong> לתולדות יהודי פולין.</li>
+                <li>סיור באזור הגטו ואנדרטת רפפורט.</li>
+                <li>אחר צהריים בכיכר גז'יבובסקי (Grzybowski).</li>
             </ul>
         </div>
 
         <div class="day-box">
-            <div class="day-title">יום 3: שופינג וגורדי שחקים (16.5)</div>
+            <div class="day-title">יום שבת | 16.5 | שופינג וערב בסטייקייה</div>
             <ul>
-                <li>קניון Złote Tarasy (טרסות הזהב).</li>
-                <li>תצפית מארמון התרבות והמדע (קומה 30).</li>
-                <li>ביקור ב-Vitkac למותגי יוקרה.</li>
+                <li>בוקר של קניות בקניון <strong>Złote Tarasy</strong> (טרסות הזהב).</li>
+                <li>עליה לתצפית בארמון התרבות והמדע (קומה 30).</li>
+                <li>ביקור בבית הכלבו היוקרתי <strong>Vitkac</strong>.</li>
+            </ul>
+            
+            <div class="reservation-box">
+                <span class="reservation-icon">🍽️</span>
+                <div>
+                    <strong>הזמנה למסעדה: Beef and Pepper Steak house</strong><br>
+                    שעה: 19:00 | עבור 4 סועדים | מיקום: Main Hall
+                </div>
+            </div>
+        </div>
+
+        <div class="day-box">
+            <div class="day-title">יום ראשון | 17.5 | פארקים וקניון Arkadia</div>
+            <ul>
+                <li>טיול רגוע בפארק <strong>Łazienki</strong> (ארמון על המים).</li>
+                <li>קניות מאסיביות בקניון <strong>Westfield Arkadia</strong>.</li>
+                <li>ערב ב-Hala Koszyki (מתחם אוכל טרנדי).</li>
             </ul>
         </div>
 
         <div class="day-box">
-            <div class="day-title">יום 4: פארקים וקניון Arkadia (17.5)</div>
+            <div class="day-title">יום שני | 18.5 | פרידה מוורשה</div>
             <ul>
-                <li>טיול בוקר בפארק לזינסקי (Łazienki).</li>
-                <li>קניות בקניון Westfield Arkadia (הגדול בעיר).</li>
-                <li>ערב קולינרי ב-Hala Koszyki.</li>
-            </ul>
-        </div>
-
-        <div class="day-box">
-            <div class="day-title">יום 5: פרידה ורובע פראגה (18.5)</div>
-            <ul>
-                <li>החלפת משמרות בקבר החייל האלמוני (ליד המלון).</li>
-                <li>ביקור במרכז Koneser ברובע פראגה.</li>
-                <li>יציאה לשדה ב-19:00 (טיסה ב-21:35).</li>
-            </ul>
-        </div>
-
-        <div class="highlight">
-            <strong>טיפ זהב ל-4 מבוגרים:</strong> השתמשו ב-Uber או Bolt. זה נוח, זמין וזול מאוד עבור קבוצה של ארבעה.
-        </div>
-    </div>
-</div>
-
-<footer class="footer">
-    <p>טיול מהנה לוורשה!</p>
-    <p>&copy; 2026 - המדריך האישי שלכם</p>
-</footer>
-
-</body>
-</html>
+                <li>החלפת משמרות בקבר החייל האלמוני (צמוד למלון).</li>
+                <li>ביקור
